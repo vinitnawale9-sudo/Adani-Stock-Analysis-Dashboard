@@ -21,3 +21,4 @@ Monthly trading volume insights help identify periods of high market activity an
 
 Comparative Visualizations:
 Combined charts for 52-week high, 52-week low, open, close, and volume provide a holistic view of stock performance.
+![image alt](https://github.com/vinitnawale9-sudo/Adani-Stock-Analysis-Dashboard/blob/d98fc69c7cefeeed77eb89544e0b3bb6eabd3561/Adani%20Stock%20Analysis.png)
